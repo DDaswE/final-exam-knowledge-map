@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Final Exam Knowledge Map</title>
+    <meta
+      name="description"
+      content="A gentle bilingual knowledge-map app for final exam prep."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#hero">
+          <span class="brand-mark">✿</span>
+          <span data-i18n="brand">Final Knowledge Map</span>
+        </a>
+
+        <div class="topbar-actions">
+          <button
+            id="language-toggle"
+            class="language-toggle"
+            type="button"
+            aria-label="Switch language"
+          >
+            <span class="toggle-pill">中文</span>
+            <span class="toggle-divider">/</span>
+            <span class="toggle-pill active">EN</span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero card" id="hero">
+          <div class="hero-copy">
+            <span class="eyebrow" data-i18n="eyebrow">Gentle final prep, one cluster at a time</span>
+            <h1 data-i18n="heroTitle">Turn final exam prep into a gentle, clear knowledge map.</h1>
+            <p class="hero-text" data-i18n="heroSubtitle">
+              Break your course into connected clusters, track mastery with care,
+              and always know where to start, what to strengthen, and how far
+              you’ve come.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-button" href="#map" data-i18n="primaryCta">Start my knowledge map</a>
+              <a class="secondary-button" href="#features" data-i18n="secondaryCta">See how it works</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="map-card">
+              <div class="map-header">
+                <span class="map-dot dot-pink"></span>
+                <span class="map-dot dot-yellow"></span>
+                <span class="map-dot dot-green"></span>
+              </div>
+              <div class="map-grid">
+                <div class="cluster cluster-foundation">
+                  <span data-i18n="clusterFoundation">Foundations</span>
+                </div>
+                <div class="cluster cluster-connecting"></div>
+                <div class="cluster cluster-mastery">
+                  <span data-i18n="clusterMastery">Mastery</span>
+                </div>
+                <div class="cluster cluster-review">
+                  <span data-i18n="clusterReview">Needs Review</span>
+                </div>
+                <div class="cluster cluster-current">
+                  <span data-i18n="clusterCurrent">Current Layer</span>
+                </div>
+                <div class="cluster cluster-solid">
+                  <span data-i18n="clusterSolid">Solid</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="intro two-column" id="map">
+          <div class="card soft-card">
+            <h2 data-i18n="introTitle">This isn’t a tool that simply tells you to study more.</h2>
+            <p data-i18n="introBody1">
+              It’s a softer way to make studying make sense. By turning a course
+              into connected knowledge clusters with dependencies and mastery
+              states, it helps you see what’s foundational, what feels shaky,
+              and what may need review.
+            </p>
+            <p data-i18n="introBody2">
+              So your progress isn’t just a list of finished tasks — it becomes a
+              map of understanding.
+            </p>
+          </div>
+
+          <div class="card status-card">
+            <h3 data-i18n="statusTitle">Learning feels clearer when you can tell the difference between:</h3>
+            <ul class="status-list">
+              <li><span class="badge badge-seen"></span><span data-i18n="statusSeen">Seen it</span></li>
+              <li><span class="badge badge-learning"></span><span data-i18n="statusLearning">Learning it</span></li>
+              <li><span class="badge badge-solid"></span><span data-i18n="statusSolid">Solid now</span></li>
+              <li><span class="badge badge-review"></span><span data-i18n="statusReview">Ready for review</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="problem-solution two-column" id="features">
+          <article class="card">
+            <p class="section-tag" data-i18n="problemTag">Why finals feel overwhelming</p>
+            <h2 data-i18n="problemTitle">Studying feels hard when the structure is invisible.</h2>
+            <ul class="feature-list">
+              <li data-i18n="problem1">You’re not sure where to begin.</li>
+              <li data-i18n="problem2">Simple topics can create false confidence.</li>
+              <li data-i18n="problem3">Progress feels blurry even after a lot of effort.</li>
+              <li data-i18n="problem4">Everything starts to feel like one huge pile.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <p class="section-tag" data-i18n="solutionTag">What this app does</p>
+            <h2 data-i18n="solutionTitle">It turns that pile into a map you can build, revisit, and trust.</h2>
+            <ul class="feature-list">
+              <li data-i18n="solution1">Split a course into meaningful clusters.</li>
+              <li data-i18n="solution2">Connect concepts through prerequisites and dependencies.</li>
+              <li data-i18n="solution3">Track mastery with more care than done / not done.</li>
+              <li data-i18n="solution4">See what layer you’re building next.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="value-grid" id="values">
+          <article class="card value-card">
+            <div class="value-icon">☁️</div>
+            <h3 data-i18n="value1Title">Reduce the mess</h3>
+            <p data-i18n="value1Body">Turn one overwhelming course into a structured map of connected ideas.</p>
+          </article>
+          <article class="card value-card">
+            <div class="value-icon">🌱</div>
+            <h3 data-i18n="value2Title">Calibrate confidence</h3>
+            <p data-i18n="value2Body">See the difference between “I’ve seen this” and “I truly understand this.”</p>
+          </article>
+          <article class="card value-card">
+            <div class="value-icon">✨</div>
+            <h3 data-i18n="value3Title">Make progress visible</h3>
+            <p data-i18n="value3Body">Each study session fills in more of your knowledge map.</p>
+          </article>
+        </section>
+
+        <section class="card feature-panel">
+          <div>
+            <p class="section-tag" data-i18n="featureTag">A softer study workflow</p>
+            <h2 data-i18n="featureTitle">Study with structure, not panic.</h2>
+          </div>
+          <div class="feature-grid">
+            <div>
+              <h3 data-i18n="feature1Title">Knowledge clusters</h3>
+              <p data-i18n="feature1Body">Break a class into smaller pieces that feel easier to hold.</p>
+            </div>
+            <div>
+              <h3 data-i18n="feature2Title">Dependencies</h3>
+              <p data-i18n="feature2Body">Know what supports what, so you can strengthen the right foundation first.</p>
+            </div>
+            <div>
+              <h3 data-i18n="feature3Title">Mastery states</h3>
+              <p data-i18n="feature3Body">Track whether something is new, in progress, solid, or ready for review.</p>
+            </div>
+            <div>
+              <h3 data-i18n="feature4Title">Visual progress</h3>
+              <p data-i18n="feature4Body">Watch your understanding grow across the map, one piece at a time.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="cta card">
+          <div>
+            <p class="section-tag" data-i18n="ctaTag">A calmer kind of progress</p>
+            <h2 data-i18n="ctaTitle">Turn scattered studying into a map you can trust.</h2>
+            <p data-i18n="ctaBody">
+              You do not have to master everything at once. Start with one
+              cluster, build one layer, and let your understanding grow into
+              something visible and reassuring.
+            </p>
+          </div>
+          <a class="primary-button" href="#hero" data-i18n="ctaButton">Start mapping my course</a>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
